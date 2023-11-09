@@ -3,31 +3,31 @@
 
 # Areas
 
-## Area 1
+## Central Cathedral
 
 ### Narrative
 
 ### Gameplay
 
-## Area 2
+## Catacombs
 
 ### Narrative
 
 ### Gameplay
 
-## Area 3
+## Catacombs
 
 ### Narrative
 
 ### Gameplay
 
-## Area 4
+## Prayer Room
 
 ### Narrative
 
 ### Gameplay
 
-## Area 5
+## Accursed Crypt
 
 ### Narrative
 
