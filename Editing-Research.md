@@ -7,6 +7,7 @@ I decided that the theme for my level would be a mix of cathedrals, catacombs, a
 ## Real World Locations
 I decided to look into real world pictures of cathedrals, catacombs, and crypts to give myself an idea of the aesthetics I want in my level.
 
+### Cathedrals
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/36d657c3-d4b8-4e52-bb6b-3cb288986d55)
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/d530be4b-805e-41b3-b448-accde787f30d)
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/8fd7b5e0-a372-444a-bd55-bfdd328537ea)
@@ -19,7 +20,7 @@ I decided to look into real world pictures of cathedrals, catacombs, and crypts 
 
 ## Game References
 
-###Cathedrals
+### Cathedrals
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/31b42010-20b2-471e-9189-8eca28e785f5)
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/b946932a-80e6-48aa-836f-45a40af26dc2)
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/455d9ad4-1b5d-40d9-abee-881cf8827c61)
