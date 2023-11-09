@@ -22,6 +22,7 @@ I decided to look into real world pictures of cathedrals, catacombs, and crypts 
 
 ## Game References
 I decided to look into how these kinds of areas are represented in different games, primarily looking into these kinds of areas in certain FromSoftware games for reference.
+
 ### Cathedrals
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/38ccc013-64f7-466b-ade9-1d808bbf2200)
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/31b42010-20b2-471e-9189-8eca28e785f5)
