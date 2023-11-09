@@ -3,6 +3,9 @@
 [https://www.quaddicted.com/files/wads/chicosruin.zip](https://www.quaddicted.com/files/wads/chicosruin.zip)
 
 ## Real World Locations
+![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/36d657c3-d4b8-4e52-bb6b-3cb288986d55)
+
+
 
 ## Game References
 
