@@ -11,6 +11,8 @@ I decided to look into real world pictures of cathedrals, catacombs, and crypts 
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/36d657c3-d4b8-4e52-bb6b-3cb288986d55)
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/d530be4b-805e-41b3-b448-accde787f30d)
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/8fd7b5e0-a372-444a-bd55-bfdd328537ea)
+
+### Catacombs/Crypts
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/c8d38928-cb20-4033-b52d-3a04893bbb9f)
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/70cab86b-546b-441e-9d99-405633a51899)
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/de36ceea-0a17-46e7-a196-dc786995e619)
@@ -26,7 +28,7 @@ I decided to look into real world pictures of cathedrals, catacombs, and crypts 
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/455d9ad4-1b5d-40d9-abee-881cf8827c61)
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/38ccc013-64f7-466b-ade9-1d808bbf2200)
 
-
+### Catacombs
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/9f0e1c58-6628-493f-910a-f331ce48281f)
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/a8c32869-7a52-4123-9cc6-2253d1151d26)
 ![image](https://github.com/Barajas04/Quake-Singleplayer-Project/assets/117888198/2ea32453-b6fe-4eed-b0c5-421850c422a7)
