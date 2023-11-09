@@ -1,3 +1,5 @@
+# Bubble Diagram
+
 # Areas
 
 ## Area 1
@@ -29,5 +31,3 @@
 ### Narrative
 
 ### Gameplay
-
-# Bubble Diagram
